@@ -39,7 +39,7 @@ python-dotenv~=0.9
 python-jose~=3.0
 pytz==2019.2
 PyX==0.14.1
-requests==2.21.0
+requests==2.33.0
 scapy==2.4.3
 sentry-sdk==0.*
 setproctitle==1.1.10
