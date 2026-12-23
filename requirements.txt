@@ -23,7 +23,7 @@ Jinja2==2.*
 kiwisolver==1.*
 MarkupSafe==1.*
 matplotlib==3.0.3
-numpy==1.16.2
+numpy==1.22.0
 parso==0.4.0
 pexpect==4.7.0
 pgcli==2.1.1
